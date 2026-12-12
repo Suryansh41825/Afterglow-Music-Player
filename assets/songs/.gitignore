@@ -1,0 +1,3 @@
+# Keep local audio and authoring files private.
+*
+!.gitignore
